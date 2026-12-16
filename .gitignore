@@ -1,0 +1,6 @@
+# Herdr's local editor metadata, emitted during `herdr-app check`.
+mods/red-matter/*.d.ts
+mods/red-matter/jsconfig.json
+
+# macOS Finder metadata.
+.DS_Store

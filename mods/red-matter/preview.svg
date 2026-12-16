@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330">
+  <rect width="560" height="330" fill="#1A1B1D"/>
+  <rect x="12" y="12" width="108" height="306" rx="4" fill="#1A1B1D" stroke="#353639"/>
+  <rect x="132" y="12" width="416" height="26" fill="#1A1B1D"/>
+  <text x="142" y="30" font-family="sans-serif" font-size="14" font-weight="700" fill="#E6E5E2">MAQUI</text>
+  <rect x="132" y="52" width="116" height="83" rx="5" fill="#202124" stroke="#353639"/>
+  <rect x="256" y="52" width="116" height="83" rx="5" fill="#202124" stroke="#353639"/>
+  <rect x="380" y="52" width="168" height="83" rx="5" fill="#202124" stroke="#353639"/>
+  <circle cx="523" cy="99" r="9" fill="none" stroke="#B80D40" stroke-opacity=".38"/>
+  <path d="M401 112 Q441 81 487 104 Q508 117 536 85" fill="none" stroke="#7A7E83" stroke-width=".6" stroke-opacity=".45"/>
+  <rect x="132" y="153" width="416" height="165" rx="5" fill="#202124" stroke="#353639"/>
+  <path d="M144 172h391" stroke="#353639"/>
+  <text x="147" y="167" font-family="monospace" font-size="8" letter-spacing="3" fill="#E6E5E2">TERMINAL</text>
+  <path d="M29 63h70M29 87h58M29 111h64M29 135h49" stroke="#7A7E83" stroke-width="3"/>
+  <path d="M22 273 Q47 226 89 248 Q105 256 117 224" fill="none" stroke="#B80D40" stroke-width=".8"/>
+  <path d="M21 288 Q47 252 96 283" fill="none" stroke="#7A7E83" stroke-width=".7"/>
+  <text x="26" y="309" font-family="monospace" font-size="7" fill="#E6E5E2">AGENTS</text>
+</svg>

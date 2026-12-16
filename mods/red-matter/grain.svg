@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180">
+  <g fill="currentColor" opacity=".55">
+    <path d="M5 8h1v1H5zm31 14h1v1h-1zm21-17h1v1h-1zm58 19h1v1h-1zm24-14h1v1h-1zm38 11h1v1h-1zm44-17h1v1h-1zm32 16h1v1h-1zm57-11h1v1h-1zm31 17h1v1h-1zM18 45h1v1h-1zm22 17h1v1h-1zm49-23h1v1h-1zm37 15h1v1h-1zm40-10h1v1h-1zm22 24h1v1h-1zm44-23h1v1h-1zm41 18h1v1h-1zm50-22h1v1h-1zm28 15h1v1h-1zM10 91h1v1h-1zm30-12h1v1h-1zm39 27h1v1h-1zm30-23h1v1h-1zm44 15h1v1h-1zm34-21h1v1h-1zm37 26h1v1h-1zm45-16h1v1h-1zm47 20h1v1h-1zm28-25h1v1h-1zM13 136h1v1h-1zm42-24h1v1h-1zm29 37h1v1h-1zm41-20h1v1h-1zm45 24h1v1h-1zm30-39h1v1h-1zm34 26h1v1h-1zm49-18h1v1h-1zm40 29h1v1h-1zm26-22h1v1h-1zM8 167h1v1H8zm93 6h1v1h-1zm76-5h1v1h-1zm92 8h1v1h-1zm84-11h1v1h-1z"/>
+    <circle cx="74" cy="56" r=".65"/><circle cx="196" cy="15" r=".65"/><circle cx="292" cy="113" r=".65"/><circle cx="151" cy="162" r=".65"/><circle cx="251" cy="72" r=".65"/>
+  </g>
+</svg>
